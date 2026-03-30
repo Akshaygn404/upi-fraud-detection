@@ -1,0 +1,17 @@
+# Virtual env
+dproj1/
+
+# Data
+data/*.csv
+!data/sample_data.csv
+
+# Raw datasets
+reference_data/
+
+# Database
+database/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
